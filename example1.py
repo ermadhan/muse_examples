@@ -1,6 +1,6 @@
 import os
-
 from openai import OpenAI
+
 url=os.environ["AI_CREDIT_URL"]
 key=os.environ["AI_CREDIT_KEY"]
 
